@@ -36,3 +36,7 @@ powershell ==> powershell ==> $env:Path += ";C:\terraform"
 
 for windows installation load drivers
 driver_name -extractdrivers .
+
+check windows activation:
+powershell admin
+(Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SoftwareProtectionPlatform').BackupProductKeyDefault
